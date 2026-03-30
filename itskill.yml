@@ -1,0 +1,1476 @@
+it_world:
+  foundations:
+    fundamentals:
+      - logic
+      - problem_solving
+      - troubleshooting
+      - abstraction
+      - systems_thinking
+    mathematics:
+      - binary
+      - boolean_logic
+      - algebra_basics
+      - statistics_basics
+    communication:
+      - technical_writing
+      - documentation
+      - presentation
+      - stakeholder_communication
+    governance:
+      - agile:
+          - scrum
+          - kanban
+      - itil
+      - change_management
+      - incident_management
+      - problem_management
+      - asset_management
+      - service_management
+    compliance:
+      - gdpr
+      - iso_27001
+      - access_control
+      - audit
+      - retention_policies
+    quality:
+      - sla
+      - sli
+      - slo
+      - testing
+      - validation
+
+  hardware:
+    compute:
+      - cpu
+      - gpu
+      - ram
+      - motherboard
+      - psu
+      - cooling
+      - accelerator_cards
+    storage_hardware:
+      - hdd
+      - ssd
+      - nvme
+      - sata_drives
+      - sas_drives
+      - raid_controller
+      - hba
+    networking:
+      - router
+      - switch
+      - managed_switch
+      - firewall_appliance
+      - access_point
+      - load_balancer
+      - modem
+      - sfp_modules
+      - patch_panels
+      - cabling:
+          - ethernet
+          - fiber
+          - coax
+    endpoint_devices:
+      - workstations
+      - laptops
+      - thin_clients
+      - mobile_devices
+      - tablets
+      - printers
+      - scanners
+      - conference_devices
+    server_hardware:
+      - rack_servers
+      - tower_servers
+      - blade_servers
+      - mini_pc
+      - nas_appliances
+    av_hardware:
+      - ledwall:
+          - panels
+          - processors
+          - senders
+          - receivers
+          - controllers
+      - audio_interfaces
+      - dsp_processors
+      - stageboxes
+      - microphones
+      - speakers
+      - amplifiers
+      - lighting_consoles
+      - dimmers
+      - media_servers
+      - playback_servers
+      - capture_cards
+      - video_converters
+      - scalers
+      - switchers
+      - projectors
+      - cameras
+    iot_devices:
+      - sensors:
+          - temperature
+          - humidity
+          - motion
+          - light
+          - energy
+          - door_contact
+          - water_leak
+          - smoke
+          - air_quality
+      - actuators:
+          - relays
+          - smart_switches
+          - dimmers
+          - smart_plugs
+          - motor_controllers
+          - thermostatic_valves
+          - curtain_motors
+      - controllers:
+          - arduino
+          - esp8266
+          - esp32
+          - raspberry_pi
+          - plc
+          - industrial_gateways
+
+  operating_systems:
+    desktop:
+      - windows
+      - macos
+      - linux_desktop
+    server:
+      - windows_server
+      - linux_server:
+          - debian
+          - ubuntu_server
+          - rocky_linux
+          - alma_linux
+          - rhel
+          - suse
+      - unix_like
+    embedded:
+      - embedded_linux
+      - rtos
+      - custom_firmware
+    administration:
+      - users_and_groups
+      - permissions
+      - services
+      - processes
+      - scheduling
+      - package_management
+      - logs
+      - drivers
+      - remote_management
+
+  software:
+    application_types:
+      - web_apps
+      - desktop_apps
+      - mobile_apps
+      - cli_tools
+      - api_services
+      - background_services
+      - daemons
+    office_productivity:
+      - office_suite:
+          - word_processing
+          - spreadsheets
+          - presentations
+          - notes
+          - forms
+      - collaboration_tools:
+          - shared_docs
+          - team_chat
+          - video_meetings
+          - whiteboards
+      - email_clients:
+          - outlook
+          - thunderbird
+          - webmail
+      - calendaring
+      - contacts
+      - task_management
+    saas:
+      - crm
+      - erp
+      - ticketing
+      - identity_platforms
+      - project_management
+      - collaboration_platforms
+      - monitoring_platforms
+      - communication_platforms
+      - documentation_platforms
+    middleware:
+      - message_brokers:
+          - kafka
+          - rabbitmq
+          - nats
+      - caches:
+          - redis
+          - memcached
+      - web_servers:
+          - nginx
+          - apache
+          - caddy
+          - iis
+      - application_servers:
+          - tomcat
+          - node_runtime
+          - gunicorn
+          - uwsgi
+      - reverse_proxies
+      - api_gateways
+    server_software:
+      - dns_servers:
+          - bind
+          - powerdns
+          - windows_dns
+          - pihole
+          - adguard_home
+      - dhcp_servers
+      - mail_servers:
+          - postfix
+          - exim
+          - exchange
+          - dovecot
+      - file_servers
+      - print_servers
+      - vpn_servers
+      - proxy_servers
+    media_software:
+      - graphics:
+          - photoshop
+          - illustrator
+          - affinity_suite
+          - gimp
+          - inkscape
+      - video_editing:
+          - premiere
+          - davinci_resolve
+          - final_cut
+      - compositing:
+          - after_effects
+          - nuke
+      - 3d:
+          - blender
+          - cinema4d
+          - maya
+          - houdini
+      - real_time:
+          - unreal_engine
+          - unity
+          - touchdesigner
+          - notch
+      - live_production:
+          - obs
+          - vmix
+          - resolume
+          - disguise
+          - millumin
+      - audio:
+          - daw
+          - digital_mixing
+          - dante_controller
+      - lighting:
+          - grandMA
+          - onyx
+          - qlc_plus
+    iot_platforms:
+      - home_assistant
+      - openhab
+      - node_red
+      - zigbee2mqtt
+      - mosquitto
+      - esphome
+
+  development:
+    languages:
+      - python
+      - javascript
+      - typescript
+      - java
+      - go
+      - csharp
+      - php
+      - bash
+      - powershell
+      - sql
+      - c
+      - cpp
+      - micropython
+    paradigms:
+      - procedural
+      - object_oriented
+      - functional
+      - event_driven
+      - reactive
+      - asynchronous
+    version_control:
+      - git
+      - branching_strategies
+      - code_review
+      - pull_requests
+      - release_management
+    practices:
+      - clean_code
+      - refactoring
+      - linting
+      - formatting
+      - documentation
+      - testing:
+          - unit_testing
+          - integration_testing
+          - end_to_end_testing
+          - performance_testing
+          - security_testing
+      - debugging
+      - dependency_management
+    web_development:
+      frontend:
+        - html
+        - css
+        - javascript
+        - typescript
+        - responsive_design
+        - accessibility
+        - state_management
+      frontend_frameworks:
+        - react
+        - vue
+        - angular
+        - svelte
+      backend:
+        - rest_api
+        - graphql
+        - authentication
+        - authorization
+        - sessions
+        - cookies
+        - webhooks
+      backend_frameworks:
+        - express
+        - nestjs
+        - django
+        - flask
+        - fastapi
+        - spring
+        - laravel
+        - aspnet
+      web_security:
+        - cors
+        - csrf
+        - xss
+        - sql_injection
+        - rate_limiting
+        - tls_ssl
+        - oauth2
+        - openid_connect
+    mobile_development:
+      - android
+      - ios
+      - cross_platform
+    desktop_development:
+      - electron
+      - native_apps
+    embedded_development:
+      - firmware
+      - serial_communication
+      - gpio
+      - i2c
+      - spi
+      - uart
+      - low_power_design
+    api_design:
+      - openapi
+      - swagger
+      - versioning
+      - idempotency
+      - pagination
+      - validation
+    data_development:
+      - etl
+      - pipelines
+      - scripting
+      - data_validation
+
+  devops_and_operations:
+    devops:
+      - ci_cd:
+          - github_actions
+          - gitlab_ci
+          - jenkins
+          - azure_devops
+      - infrastructure_as_code:
+          - terraform
+          - ansible
+          - pulumi
+      - configuration_management
+      - release_automation
+      - secrets_management
+    containers:
+      - docker
+      - docker_compose
+      - container_registries
+      - image_building
+      - image_security
+      - kubernetes
+      - helm
+      - operators
+    virtualization:
+      - vmware
+      - hyperv
+      - kvm
+      - proxmox
+      - virtualbox
+      - vm:
+          - provisioning
+          - cloning
+          - snapshots
+          - templates
+          - orchestration
+          - backup
+          - migration
+    sre:
+      - observability
+      - incident_response
+      - postmortem
+      - capacity_planning
+      - reliability_engineering
+    workplace_ops:
+      - office_deployment
+      - identity_and_access
+      - endpoint_management
+      - printer_management
+      - patch_management
+      - software_distribution
+      - mdm
+    web_ops:
+      - web_server_management
+      - virtual_hosts
+      - reverse_proxy
+      - ssl_certificate_management
+      - caching
+      - load_balancing
+      - web_performance
+    dns_ops:
+      - zone_management
+      - record_management
+      - propagation
+      - split_horizon_dns
+      - recursive_dns
+      - authoritative_dns
+      - dns_security
+      - troubleshooting
+    mail_ops:
+      - smtp_management
+      - imap_management
+      - pop_management
+      - anti_spam
+      - anti_phishing
+      - anti_spoofing:
+          - spf
+          - dkim
+          - dmarc
+      - mailbox_administration
+      - shared_mailboxes
+      - aliases
+      - distribution_lists
+      - mail_routing
+    storage_ops:
+      - provisioning
+      - quota_management
+      - capacity_planning
+      - monitoring
+      - replication
+      - snapshots
+      - backup
+      - restore
+      - disaster_recovery
+      - tiering
+      - lifecycle_management
+    iot_ops:
+      - device_management
+      - firmware_updates
+      - remote_provisioning
+      - fleet_management
+      - edge_computing
+    media_ops:
+      - live_streaming
+      - broadcast_routing
+      - signal_flow
+      - show_control
+      - cue_management
+      - playback_management
+      - redundancy
+      - timecode
+      - sync
+      - multi_operator_workflows
+
+  networking:
+    fundamentals:
+      - osi_model
+      - tcp_ip
+      - subnetting
+      - vlan
+      - routing
+      - switching
+      - nat
+      - qos
+      - mtu
+      - arp
+      - icmp
+      - dhcp
+      - dns
+      - vpn
+      - proxy
+    services:
+      - dns:
+          - authoritative_dns
+          - recursive_dns
+          - records:
+              - a
+              - aaaa
+              - cname
+              - mx
+              - txt
+              - ns
+              - ptr
+              - srv
+      - dhcp
+      - ntp
+      - ldap
+      - radius
+      - tacacs
+    web_and_application_protocols:
+      - http
+      - https
+      - http2
+      - http3
+      - tls_ssl
+      - websocket
+      - grpc
+      - rest
+      - graphql
+    email_protocols:
+      - smtp
+      - imap
+      - pop3
+      - mx_records
+    file_and_storage_protocols:
+      - smb_cifs
+      - nfs
+      - afp
+      - iscsi
+      - fibre_channel
+      - ftp
+      - sftp
+      - sshfs
+      - webdav
+      - rsync
+      - s3_api
+      - syncthing
+    streaming_protocols:
+      - rtmp
+      - srt
+      - webrtc
+      - hls
+      - dash
+      - rtsp
+      - rist
+    av_protocols:
+      - dante
+      - aes67
+      - ndi
+      - sdi
+      - artnet
+      - sacn
+      - dmx
+      - midi
+      - osc
+      - timecode
+    iot_protocols:
+      - mqtt
+      - coap
+      - zigbee
+      - zwave
+      - matter
+      - thread
+      - bluetooth_low_energy
+      - modbus
+      - opcua
+    wireless:
+      - wifi
+      - bluetooth
+      - lora
+      - cellular
+      - nfc
+
+  systems:
+    architectures:
+      - client_server
+      - peer_to_peer
+      - monolith
+      - microservices
+      - event_driven
+      - serverless
+      - edge_computing
+      - distributed_systems
+    infrastructure_services:
+      - active_directory
+      - ldap
+      - identity_provider
+      - dns
+      - dhcp
+      - vpn
+      - file_services
+      - print_services
+      - web_services
+      - mail_services
+      - monitoring_services
+      - logging_services
+    distributed_systems:
+      - scalability
+      - fault_tolerance
+      - replication
+      - consistency
+      - consensus:
+          - raft
+          - paxos
+      - queues
+      - caching
+    system_administration:
+      - user_management
+      - permissions
+      - policy_management
+      - service_control
+      - backup_and_restore
+      - patching
+      - hardening
+    mount_management:
+      - local_mount
+      - network_mount
+      - auto_mount
+      - fstab
+      - autofs
+      - windows_drive_mapping
+      - linux_mount_points
+      - macos_volumes
+      - cloud_mount
+    media_systems:
+      - playback_systems
+      - media_servers
+      - render_nodes
+      - render_pipeline
+      - realtime_engines
+      - content_distribution
+      - show_networks
+    iot_systems:
+      - edge_devices
+      - gateways
+      - cloud_iot
+      - event_driven_architecture
+      - telemetry_collection
+      - remote_control
+      - automation_engines
+
+  storage:
+    concepts:
+      - performance
+      - latency
+      - throughput
+      - iops
+      - redundancy
+      - durability
+      - availability
+      - backup_vs_archive
+    local_storage:
+      drives:
+        - hdd
+        - ssd
+        - nvme
+        - sata
+        - sas
+        - usb_storage
+      filesystems:
+        - ext4
+        - xfs
+        - ntfs
+        - fat32
+        - exfat
+        - zfs
+        - btrfs
+        - apfs
+      raid:
+        - raid0
+        - raid1
+        - raid5
+        - raid6
+        - raid10
+        - software_raid
+        - hardware_raid
+    network_storage:
+      - nas:
+          vendors:
+            - synology
+            - qnap
+            - truenas
+            - unraid
+          features:
+            - shared_folders
+            - snapshots
+            - replication
+            - permissions
+            - apps
+            - media_services
+            - backup_jobs
+      - san
+      - distributed_storage:
+          - ceph
+          - glusterfs
+          - longhorn
+    cloud_storage:
+      - object_storage:
+          - s3
+          - azure_blob
+          - google_cloud_storage
+      - file_storage
+      - block_storage
+      - drive_services:
+          - google_drive
+          - onedrive
+          - dropbox
+          - nextcloud
+      - archive_storage
+      - backup_storage
+    storage_protocols:
+      file_level:
+        - nfs
+        - smb_cifs
+        - afp
+        - webdav
+      block_level:
+        - iscsi
+        - fibre_channel
+      object_level:
+        - s3_api
+      sync_level:
+        - rsync
+        - syncthing
+        - cloud_sync
+    storage_operations:
+      - mounting:
+          - local_mount
+          - network_mount
+          - cloud_mount
+          - auto_mount
+      - permissions:
+          - acl
+          - posix_permissions
+          - share_permissions
+      - quotas
+      - encryption_at_rest
+      - replication
+      - snapshots
+      - versioning
+      - backup
+      - restore
+      - integrity_check
+    cloud_mount_tools:
+      - rclone
+      - s3fs
+      - sshfs
+      - davfs
+      - smb_mount
+      - nfs_mount
+
+  cloud:
+    providers:
+      - aws
+      - azure
+      - gcp
+      - cloudflare
+      - digitalocean
+      - hetzner_cloud
+    service_models:
+      - iaas
+      - paas
+      - saas
+      - faas
+    services:
+      compute:
+        - virtual_machines
+        - autoscaling
+        - serverless_functions
+        - containers
+        - kubernetes_services
+      networking:
+        - vpc
+        - subnets
+        - security_groups
+        - load_balancers
+        - dns
+        - cdn
+        - vpn
+      storage:
+        - object_storage
+        - block_storage
+        - file_storage
+        - backup
+        - archive
+      data:
+        - managed_databases
+        - data_warehouse
+        - streaming_services
+        - cache_services
+      application:
+        - app_hosting
+        - api_management
+        - queues
+        - notification_services
+      identity:
+        - iam
+        - secrets
+        - key_management
+      observability:
+        - logging
+        - metrics
+        - tracing
+    cloud_operations:
+      - provisioning
+      - governance
+      - cost_management
+      - tagging
+      - policy_management
+      - security_baselines
+      - hybrid_cloud
+      - multicloud
+      - migration
+
+  data:
+    databases:
+      relational:
+        - postgresql
+        - mysql
+        - mariadb
+        - sql_server
+        - oracle
+      nosql:
+        - mongodb
+        - redis
+        - elasticsearch
+        - cassandra
+      time_series:
+        - influxdb
+        - timescaledb
+      graph:
+        - neo4j
+    concepts:
+      - schema_design
+      - indexing
+      - replication
+      - partitioning
+      - backup
+      - migration
+      - query_optimization
+      - transactions
+    data_engineering:
+      - etl
+      - elt
+      - pipelines
+      - batch_processing
+      - stream_processing
+      - data_validation
+      - orchestration
+    analytics:
+      - dashboards
+      - reporting
+      - bi_tools
+      - visualization
+
+  security:
+    fundamentals:
+      - confidentiality
+      - integrity
+      - availability
+      - least_privilege
+      - defense_in_depth
+    identity_and_access:
+      - iam
+      - mfa
+      - sso
+      - ldap
+      - active_directory
+      - role_based_access
+    infrastructure_security:
+      - firewalling
+      - segmentation
+      - hardening
+      - patching
+      - endpoint_protection
+      - vulnerability_management
+    application_security:
+      - secure_coding
+      - secret_management
+      - dependency_scanning
+      - authentication
+      - authorization
+      - api_security
+    email_security:
+      - spf
+      - dkim
+      - dmarc
+      - anti_spam
+      - anti_phishing
+      - mail_filtering
+    web_security:
+      - tls_ssl
+      - waf
+      - headers
+      - certificate_management
+    monitoring_and_response:
+      - siem
+      - alerting
+      - incident_response
+      - forensics_basics
+      - logging
+
+  web:
+    server_client_model:
+      client:
+        - browser
+        - mobile_app
+        - desktop_app
+        - api_client
+      server:
+        - web_server
+        - application_server
+        - database_server
+        - cache_server
+    hosting:
+      - static_sites
+      - dynamic_sites
+      - shared_hosting
+      - vps
+      - container_hosting
+      - serverless_hosting
+      - cdn
+      - edge_delivery
+    components:
+      - frontend
+      - backend
+      - api
+      - sessions
+      - cookies
+      - caching
+      - queues
+      - auth
+    web_servers:
+      - nginx
+      - apache
+      - caddy
+      - iis
+    application_delivery:
+      - reverse_proxy
+      - load_balancing
+      - ssl_termination
+      - caching
+      - compression
+
+  office:
+    productivity:
+      - documents
+      - spreadsheets
+      - presentations
+      - email
+      - calendars
+      - notes
+      - forms
+      - file_sharing
+    collaboration:
+      - chat
+      - video_conferencing
+      - shared_mailboxes
+      - shared_calendars
+      - team_workspaces
+      - task_tracking
+    administration:
+      - user_management
+      - licensing
+      - permissions
+      - backups
+      - retention
+      - device_enrollment
+      - identity_sync
+
+  email:
+    architecture:
+      - clients
+      - servers
+      - relays
+      - gateways
+      - mailboxes
+      - aliases
+      - distribution_lists
+      - shared_inboxes
+    protocols:
+      - smtp
+      - imap
+      - pop3
+    routing:
+      - mx_records
+      - relays
+      - smart_hosts
+      - mail_flow_rules
+    security:
+      - spf
+      - dkim
+      - dmarc
+      - tls
+      - anti_spam
+      - anti_phishing
+      - sandboxing
+      - quarantine
+    administration:
+      - mailbox_management
+      - archiving
+      - journaling
+      - retention
+      - migration
+      - delegation
+
+  documentation:
+    types:
+      - technical_docs
+      - architecture_docs
+      - api_docs
+      - user_guides
+      - runbooks
+      - playbooks
+      - onboarding_docs
+      - troubleshooting_guides
+      - inventory
+      - diagrams
+    tools:
+      - markdown
+      - confluence
+      - swagger
+      - diagrams_net
+      - wiki
+      - readme
+    practices:
+      - versioning
+      - review
+      - templates
+      - knowledge_base
+      - decision_records
+
+  graphics:
+    fundamentals:
+      - color_theory
+      - composition
+      - typography
+      - branding
+      - layout
+    2d:
+      - raster
+      - vector
+      - image_editing
+      - illustration
+      - ui_assets
+    workflows:
+      - export_formats
+      - optimization
+      - color_management
+      - print_vs_digital
+
+  video:
+    fundamentals:
+      - codecs:
+          - h264
+          - h265
+          - prores
+          - dnxhd
+      - containers:
+          - mp4
+          - mov
+          - mkv
+          - mxf
+      - resolution:
+          - hd
+          - fullhd
+          - uhd
+          - 4k
+          - 8k
+      - frame_rate
+      - bitrate
+      - chroma_subsampling
+    production:
+      - filming
+      - ingest
+      - editing
+      - color_grading
+      - compositing
+      - motion_graphics
+      - mastering
+      - delivery
+    live:
+      - switching
+      - streaming
+      - recording
+      - replay
+      - transcoding
+      - monitoring
+      - redundancy
+
+  audio:
+    fundamentals:
+      - sample_rate
+      - bit_depth
+      - gain_staging
+      - latency
+      - signal_flow
+    production:
+      - recording
+      - editing
+      - mixing
+      - mastering
+      - routing
+    live_audio:
+      - foh
+      - monitors
+      - stageboxes
+      - patching
+      - scene_management
+    protocols:
+      - dante
+      - aes67
+      - avb
+      - madi
+      - analog_audio
+      - digital_audio
+    systems:
+      - dsp
+      - audio_networking
+      - distributed_audio
+      - matrix_routing
+
+  lighting:
+    fundamentals:
+      - intensity
+      - color
+      - movement
+      - focus
+      - beam
+      - wash
+    control:
+      - dmx
+      - artnet
+      - sacn
+      - cue_stacks
+      - showfiles
+    fixtures:
+      - pars
+      - moving_heads
+      - strobes
+      - pixel_bars
+      - leds
+      - hazers
+      - followspots
+    design:
+      - stage_lighting
+      - architectural_lighting
+      - pixel_mapping
+      - timecode_sync
+
+  ledwall_and_display:
+    ledwall:
+      - processing
+      - mapping
+      - scaling
+      - signal_distribution
+      - calibration
+      - brightness_management
+      - redundancy
+    display_systems:
+      - projectors
+      - monitors
+      - confidence_screens
+      - digital_signage
+    playback:
+      - media_servers
+      - content_scheduling
+      - synchronized_playback
+
+  render_and_3d:
+    concepts:
+      - modeling
+      - sculpting
+      - uv_mapping
+      - texturing
+      - materials
+      - shading
+      - rigging
+      - animation
+      - simulation
+      - lighting
+      - rendering
+      - compositing
+    render_types:
+      - real_time_render
+      - offline_render
+      - ray_tracing
+      - path_tracing
+    render_pipeline:
+      - asset_management
+      - scene_optimization
+      - render_farm
+      - render_nodes
+      - frame_output
+      - post_processing
+    tools:
+      - blender
+      - unreal_engine
+      - unity
+      - cinema4d
+      - maya
+      - houdini
+      - notch
+      - touchdesigner
+
+  live_and_broadcast:
+    live_production:
+      - run_of_show
+      - cueing
+      - switching
+      - routing
+      - multiview
+      - operator_roles
+    streaming:
+      - encoder
+      - transcoder
+      - cdn_distribution
+      - adaptive_bitrate
+      - low_latency_delivery
+    broadcast:
+      - sdi_workflows
+      - ndi_workflows
+      - graphics_playout
+      - replay
+      - intercom
+      - tally
+      - redundancy
+    show_control:
+      - timelines
+      - trigger_systems
+      - automation
+      - synchronization
+
+  iot:
+    domains:
+      - smart_home
+      - industrial_iot
+      - smart_building
+      - smart_city
+      - environmental_monitoring
+    devices:
+      - sensors
+      - actuators
+      - gateways
+      - controllers
+      - edge_nodes
+    architectures:
+      - telemetry
+      - command_and_control
+      - edge_processing
+      - cloud_integrations
+      - event_driven_iot
+    integrations:
+      - api_integrations
+      - voice_assistants:
+          - alexa
+          - google_home
+          - siri
+      - dashboards
+      - alerts
+      - automation_rules
+
+  domotics:
+    areas:
+      - lighting_automation
+      - climate_control
+      - access_control
+      - blinds_and_shutters
+      - irrigation
+      - energy_management
+      - presence_detection
+      - multimedia_control
+      - security_systems:
+          - cameras
+          - alarms
+          - sensors
+    platforms:
+      - home_assistant
+      - node_red
+      - openhab
+      - matter
+      - knx
+      - zigbee
+      - zwave
+    automations:
+      - schedules
+      - triggers
+      - scenes
+      - occupancy_based_actions
+      - energy_saving_policies
+      - fail_safe_logic
+
+  ai:
+    foundations:
+      - machine_learning
+      - deep_learning
+      - statistics
+      - data_preprocessing
+    machine_learning:
+      - supervised_learning
+      - unsupervised_learning
+      - reinforcement_learning
+      - feature_engineering
+      - model_evaluation
+    deep_learning:
+      - neural_networks
+      - cnn
+      - rnn
+      - transformers
+      - embeddings
+    generative_ai:
+      - llm
+      - image_generation
+      - video_generation
+      - audio_generation
+      - prompt_engineering
+      - agents
+      - rag
+      - fine_tuning
+    mlops:
+      - experiment_tracking
+      - model_registry
+      - deployment
+      - monitoring
+      - inference_pipelines
+      - feature_store
+    edge_ai:
+      - on_device_inference
+      - tinyml
+      - sensor_inference
+      - embedded_ai
+    ai_for_media:
+      - upscaling
+      - transcription
+      - captioning
+      - generative_visuals
+      - voice_processing
+    ai_for_iot:
+      - anomaly_detection
+      - predictive_maintenance
+      - smart_automation
+
+  homelab:
+    infrastructure:
+      - servers
+      - mini_pc
+      - proxmox
+      - vm
+      - containers
+      - nas
+      - ups
+      - managed_switches
+      - access_points
+    storage:
+      - raid
+      - zfs_pools
+      - backup_server
+      - media_storage
+      - cloud_sync
+    services:
+      - dns
+      - dhcp
+      - reverse_proxy
+      - web_server
+      - mail_lab
+      - vpn
+      - file_server
+      - media_server
+      - monitoring
+      - smart_home_hub
+      - password_manager
+      - git_server
+      - container_registry
+    use_cases:
+      - self_hosting
+      - backup_testing
+      - kubernetes_lab
+      - streaming_lab
+      - render_node
+      - iot_lab
+      - office_lab
+      - network_lab
+      - security_lab
+      - automation_lab
+
+  tools:
+    infrastructure_tools:
+      - docker
+      - kubernetes
+      - terraform
+      - ansible
+      - proxmox
+      - vmware
+      - hyperv
+      - truenas
+      - synology
+      - qnap
+    development_tools:
+      - git
+      - vscode
+      - ide
+      - postman
+      - docker_desktop
+      - linters
+    monitoring_tools:
+      - prometheus
+      - grafana
+      - loki
+      - elk_stack
+      - zabbix
+      - uptime_kuma
+    networking_tools:
+      - wireshark
+      - tcpdump
+      - dig
+      - nslookup
+      - traceroute
+      - ping
+    storage_tools:
+      - rclone
+      - rsync
+      - syncthing
+      - restic
+      - borgbackup
+    media_tools:
+      - obs
+      - vmix
+      - resolume
+      - disguise
+      - touchdesigner
+      - notch
+      - dante_controller
+      - grandMA
+    iot_tools:
+      - home_assistant
+      - node_red
+      - zigbee2mqtt
+      - mosquitto
+      - esphome
